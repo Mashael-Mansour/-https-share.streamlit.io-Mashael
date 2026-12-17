@@ -1,6 +1,6 @@
 import streamlit as st
-import streamlit as pd
-import plotly as px
+import pandas as pd
+import plotly.express as px
 
 st.title("TechMart Sales Dashboard Mashael")          # add your name here
 
